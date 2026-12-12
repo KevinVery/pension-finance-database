@@ -1,5 +1,5 @@
 {
-  "version": "v214",
+  "version": "v215",
   "framework": "framework_v01",
   "libraries": {
     "release": "libraries_20261111_v71",
@@ -44,8 +44,8 @@
       ]
     }
   },
-  "records": 208731,
-  "indicators": 888,
+  "records": 208539,
+  "indicators": 887,
   "files": [
     {
       "path": "404.html",
@@ -84,71 +84,66 @@
     },
     {
       "path": "data/part01.js",
-      "bytes": 25165431,
-      "sha256": "88cac9192a04bf0bf7491cd55f024d0b25c8b224081da555c1f863fd92f2cb9f"
+      "bytes": 25164984,
+      "sha256": "d7b33684a5c27124da900a85c8e1555cdc299e9a64fca7fdaf34eee4ddb4b592"
     },
     {
       "path": "data/part02.js",
-      "bytes": 25164297,
-      "sha256": "ce3e07745e5de76cd93bd08474b2fb6626ec07952e44dab9d7a5460e5902c221"
+      "bytes": 25164540,
+      "sha256": "82c4984a90e36f8e667f0dac33cac9c16110209a99d852ee986d2bbf9a8c80de"
     },
     {
       "path": "data/part03.js",
-      "bytes": 25164255,
-      "sha256": "fa4fbaf96fe8fdac0b4878d269d03c7418f037931dd977705a0a0e6357195d79"
+      "bytes": 25164498,
+      "sha256": "10696546959c1bd0023d01b1c76a04417388e06426990c79258d0a2bc161e9f2"
     },
     {
       "path": "data/part04.js",
-      "bytes": 25163989,
-      "sha256": "d14874f12d5efb3162cdec6664fa2237ad54ee10804d6497bd8cc483aed0642f"
+      "bytes": 25164238,
+      "sha256": "2d4070b8e975e464e8392b8f783c4ac7a2b6a7a91c8bb28862cae4e81e83b964"
     },
     {
       "path": "data/part05.js",
-      "bytes": 25165205,
-      "sha256": "6c712419d08e91c11ae8893365fde858688ad07eb448587702e6e12cae199ae5"
+      "bytes": 25165431,
+      "sha256": "d1c4f747e3cd1888b9200ac3b177ae2a51b41fce73c1691585f653e0cf8585a8"
     },
     {
       "path": "data/part06.js",
-      "bytes": 25165541,
-      "sha256": "6c93a08c10b3d19faaf54d57527c769fe0ef21294a64788484a2ec768efb48c4"
+      "bytes": 25132261,
+      "sha256": "c6e1a0deae739bde8592f8fe909d11285dd517f21a7812a8168bfa9bbb56d931"
     },
     {
       "path": "data/part07.js",
-      "bytes": 215382,
-      "sha256": "1a6b3d7e4b94f0af94bd0dfcfc7e4390c2d0ab8fef6111bc5732f80b5da897e8"
-    },
-    {
-      "path": "data/part08.js",
       "bytes": 25165239,
       "sha256": "caf57188cbbbfae3e82e3495d19022572276880f187dd5c746ed940f3378780d"
     },
     {
-      "path": "data/part09.js",
+      "path": "data/part08.js",
       "bytes": 956612,
       "sha256": "b4149e2241d596e1884594f55bdab98b12543e6c87e4e708275af7cbe89f1fea"
     },
     {
-      "path": "data/part10.js",
+      "path": "data/part09.js",
       "bytes": 19370120,
       "sha256": "f03a93edb4cb8832e2b14f1b3a25ace602b7985c4e6ad7372adbbc997eb6ea53"
     },
     {
-      "path": "data/part11.js",
+      "path": "data/part10.js",
       "bytes": 11885772,
       "sha256": "123a56ac39c6e2562559072605aa56060a85b444986c86833020445e6ab09d3d"
     },
     {
-      "path": "data/part12.js",
+      "path": "data/part11.js",
       "bytes": 16244549,
       "sha256": "02017d284ea9113b5f9d49329b05e5aef6d12045b7bcbda2f66d442951813a0c"
     },
     {
-      "path": "data/part13.js",
+      "path": "data/part12.js",
       "bytes": 6932103,
       "sha256": "7932c40a64be87221a897039e8def97e52016f71b140560c07646ca9a1c6918e"
     },
     {
-      "path": "data/part14.js",
+      "path": "data/part13.js",
       "bytes": 6540148,
       "sha256": "7106bcedf3c9e06e4ad9717f858105454e4fb2db626744442649ebe13dd1e421"
     },
@@ -195,7 +190,7 @@
     {
       "path": "data/version.js",
       "bytes": 109,
-      "sha256": "e4537d131cb91f0055a44fd97024fdbd462e6dc2817bd0e493601d13a7c39da1"
+      "sha256": "4f8dea9e442713c2c893681e17e580609fd1771985e03a2bf313bf4f82102c25"
     },
     {
       "path": "download.js",
@@ -204,8 +199,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 7018,
-      "sha256": "a50810db92436051d1911a06973595c33812ccc7cb09637af6ceb7e0032cf740"
+      "bytes": 6969,
+      "sha256": "e9f60dd6c0e64f678bae09bb9e273e746405f4acc5f23489e19acbca9c536fe0"
     },
     {
       "path": "library_links_v02.css",
