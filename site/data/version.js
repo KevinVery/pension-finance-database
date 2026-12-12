@@ -1,1 +1,1 @@
-window.PORTAL_DATA_META={"version": "v213", "updatedAt": "2026-11-11", "records": 208538, "indicators": 887};
+window.PORTAL_DATA_META={"version": "v214", "updatedAt": "2026-12-12", "records": 208731, "indicators": 888};
